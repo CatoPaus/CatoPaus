@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 195" width="420" height="195" role="img" aria-label="strudel-projects powered by Strudel Studio">
+  <defs>
+    <linearGradient id="bgStrudelLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F5F3FF" />
+    </linearGradient>
+    <radialGradient id="glowStrudelLight" cx="88%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="420" height="195" rx="12" fill="url(#bgStrudelLight)" />
+  <rect width="420" height="195" rx="12" fill="url(#glowStrudelLight)" />
+  <rect x="0.75" y="0.75" width="418.5" height="193.5" rx="11.5" fill="none" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="22" y="1" width="90" height="2.5" rx="1" fill="#7C3AED" />
+
+  <!-- Top Row -->
+  <text x="24" y="30" class="mono" font-size="10.5" font-weight="600" fill="#7C3AED" letter-spacing="1.1">MUSIC AI // STRUDEL STUDIO OUTPUT</text>
+  <g transform="translate(362, 18)" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round" opacity="0.9">
+    <line x1="2" y1="10" x2="2" y2="18" />
+    <line x1="8" y1="5" x2="8" y2="23" />
+    <line x1="14" y1="2" x2="14" y2="26" />
+    <line x1="20" y1="7" x2="20" y2="21" />
+    <line x1="26" y1="11" x2="26" y2="17" />
+  </g>
+
+  <!-- Title -->
+  <text x="24" y="60" class="sans" font-size="19" font-weight="700" fill="#0F172A">strudel-projects</text>
+
+  <!-- Description -->
+  <text x="24" y="86" class="sans" font-size="12.5" fill="#475569">Playable live-coding tracks &amp; 48 kHz lossless WAV</text>
+  <text x="24" y="104" class="sans" font-size="12.5" fill="#475569">studio instruments published from Strudel Studio</text>
+  <text x="24" y="122" class="sans" font-size="12.5" fill="#475569">(MusicCoCa + Magenta RT2 + Critique by Ear).</text>
+
+  <!-- Footer Pills -->
+  <g transform="translate(24, 152)">
+    <rect x="0" y="0" width="94" height="22" rx="5" fill="#FFFFFF" stroke="#CBD5E1" />
+    <circle cx="12" cy="11" r="3" fill="#CA8A04" />
+    <text x="22" y="14.5" class="mono" font-size="10.5" font-weight="600" fill="#1E293B">JavaScript</text>
+
+    <rect x="102" y="0" width="96" height="22" rx="5" fill="#FFFFFF" stroke="#CBD5E1" />
+    <text x="112" y="14.5" class="mono" font-size="10.5" font-weight="600" fill="#7C3AED">strudel.cc</text>
+
+    <rect x="206" y="0" width="122" height="22" rx="5" fill="#FFFFFF" stroke="#CBD5E1" />
+    <text x="216" y="14.5" class="mono" font-size="10.5" font-weight="600" fill="#059669">48 kHz WAV Pool</text>
+
+    <text x="372" y="15.5" text-anchor="end" class="mono" font-size="14" font-weight="600" fill="#475569">↗</text>
+  </g>
+</svg>

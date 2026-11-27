@@ -72,11 +72,20 @@
       <img src="./assets/card-agent-mesh-light.svg" width="48.5%" alt="Antigravity-Agent-Mesh — 4-socket Xeon bare-metal compute mesh for Antigravity 2.0" />
     </picture>
   </a>
+  &nbsp;
+  <a href="https://github.com/CatoPaus/strudel-projects">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-strudel.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-strudel-light.svg" />
+      <img src="./assets/card-strudel-light.svg" width="48.5%" alt="strudel-projects — Playable Strudel.cc songs and 48 kHz lossless WAV instruments published from Strudel Studio" />
+    </picture>
+  </a>
 </p>
 
 - [**`open-knowledge-studio`**](https://github.com/CatoPaus/open-knowledge-studio) *(TypeScript · v2.0 · 0 runtime deps)* — Turns sprawling AI research into organized, fact-checked knowledge graphs and interactive offline workspaces stored cleanly on disk (`ICM`, `OKF v0.3` with `trust_tier` gating, `A2UI v1.0`, Google AI Interactions API + Gemini 4 Argon). Live showcase: [**Buollinvárjalus mánáidgárddiin (`se-NO`) ↗**](https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/).
 - [**`genkit-turboquant-embedder`**](https://github.com/CatoPaus/genkit-turboquant-embedder) *(TypeScript · C++ N-API · [Research Spec ↗](https://catopaus.github.io/turboquant/))* — Sends a **96-byte packed `Uint8Array` chunk** instead of ~15 KB of 64-bit float JSON (`number[]`), cutting **wire bandwidth by 99.37%**, **vector RAM by 96.88%** vs. Float32, and serialization power with ~114 ns native 64-bit POPCNT Hamming retrieval.
 - [**`Antigravity-Agent-Mesh`**](https://github.com/CatoPaus/Antigravity-Agent-Mesh) *(Shell · Linux)* — Wires two used Dell Precision T7610 dual-Xeon workstations into a **4-socket, 64-thread, 192 GB ECC** home compute mesh with Antigravity **Connect over SSH** (`v2.33.0+`) compatibility, per-host S5 Wake-on-LAN, and *Interstellar*-inspired **TARS & CASE** voices.
+- [**`strudel-projects`**](https://github.com/CatoPaus/strudel-projects) *(JavaScript · `strudel.cc` · [Inside Strudel Studio ↗](https://catopaus.github.io/strudel-studio/))* — Public playable song catalog & deduplicated 48 kHz lossless WAV sample pool published from my private **Strudel Studio** workbench (**Gemini 4 Neon**, dual-encoder `EmbeddingGemma 2` + Google Magenta `MusicCoCa` Multimodal RAG over `3,014` samples, offline **Magenta RealTime 2** instrument baking, grounded Magenta GMD/DX7/Coconet/Lakh MIDI corpora, and closed-loop **Mix + Stems Critique by Ear**).
 
 ---
 
@@ -85,7 +94,6 @@
 | Repository | Stack | Purpose |
 | :--- | :--- | :--- |
 | [**`Buollinvarjalus-manaidgarddiin`**](https://github.com/CatoPaus/Buollinvarjalus-manaidgarddiin) | `HTML` · `OKF v0.3 / se-NO` | [Live Northern Sámi A2UI v1.0 fire-safety studio ↗](https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/) & [OKF knowledge graph ↗](https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/viz.html) built with `open-knowledge-studio`, 16 Lovdata/DSB/TEK17 primary sources, and UiT Divvun/GiellaLT dual-voice Neural TTS. |
-| [**`strudel-projects`**](https://github.com/CatoPaus/strudel-projects) | `JavaScript` · `strudel.cc` | Live-coding songs and selectively exported lossless WAV studio instruments published from Strudel Studio for instant playback on `strudel.cc`. |
 | [**`antigravity.google`**](https://github.com/CatoPaus/antigravity.google) | `Shell` · `Ubuntu / Debian` | Portable updater (`v2.3.10`) for Google Antigravity 2.0 (`Hub`, `IDE`, `CLI`) with `--gpu on\|off\|status` toggle & system updates. |
 | [**`unifi-google-nest-hub`**](https://github.com/CatoPaus/unifi-google-nest-hub) | `Batch` · `WebRTC / IoT` | Streams UniFi Protect security cameras onto Google Nest Hub displays with sub-second latency. |
 | [**`node-banana-genkit`**](https://github.com/CatoPaus/node-banana-genkit) | `TypeScript` | Node-based visual workflow editor built around Genkit pipelines. |
