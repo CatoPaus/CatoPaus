@@ -41,7 +41,7 @@
 
 > *"I have a cue light I can use to show you when I'm joking, if you like."* — TARS
 >
-> **Cato Paus Skrede** ([`catopaus.github.io`](https://catopaus.github.io/) · [`@CatoPaus`](https://github.com/CatoPaus) · [X `@cato_paus`](https://x.com/cato_paus)) is an **independent programmer and systems builder** exploring new AI technologies, native C++ performance, and bare-metal home servers—keeping abstractions transparent, binaries close to the silicon, and runtime bloat at zero.
+> **Cato Paus Skrede** ([`catopaus.github.io`](https://catopaus.github.io/) · [`@CatoPaus`](https://github.com/CatoPaus) · [X `@cato_paus`](https://x.com/cato_paus)) is an **independent programmer and hardware/systems builder** working across **AI developer tooling**, **C/C++ & embedded firmware**, **custom KiCad PCBs & arcade/game systems**, and **bare-metal home servers**—keeping abstractions transparent, binaries close to the silicon, and runtime bloat at zero.
 
 ---
 
@@ -114,11 +114,11 @@
 ---
 
 <details>
-<summary><code>SYS_LOG //</code> Why I Build Software This Way</summary>
+<summary><code>SYS_LOG //</code> Why I Build Software &amp; Hardware This Way</summary>
 
 - **Zero-Runtime-Dependency Bias:** Core tooling like `open-knowledge-studio` runs cleanly on the TypeScript/Node.js standard library without fragile dependency trees.
 - **File-Backed Epistemics:** Agent state belongs in inspectable Markdown and JSON artifacts on disk (`ICM`), not trapped inside opaque framework closures.
-- **Close to the Hardware:** From 1-bit Polar Quantization in C++ N-API (`genkit-turboquant-embedder`) to NUMA-pinned `systemd` slices across dual Xeon T7610 workstations (`Antigravity-Agent-Mesh`), software is most fun when it respects memory layout and real silicon.
+- **Close to the Silicon ([Embedded Linux & C99 Silo Overview ↗](https://catopaus.github.io/appliance-os/)):** Beyond public AI and Linux compute repos, I build a single-silo Buildroot `BR2_EXTERNAL` embedded Linux factory (<2s boot across x86_64/ARMv7/ARM64), custom RP2350B/PIO controllers & KiCad PCBs, a pure C99 zero-copy KMS/DRM multi-screen presenter with HDMI-CEC power cascades, and a zero-allocation C99 arcade engine—governed by AI rules, skills, subagents, runtime lifecycle hooks, and a 57-check pre-flash QA gate.
 
 </details>
 
