@@ -118,7 +118,7 @@
 
 - **Zero-Runtime-Dependency Bias:** Core tooling like `open-knowledge-studio` runs cleanly on the TypeScript/Node.js standard library without fragile dependency trees.
 - **File-Backed Epistemics:** Agent state belongs in inspectable Markdown and JSON artifacts on disk (`ICM`), not trapped inside opaque framework closures.
-- **Close to the Silicon ([Embedded Linux & C99 Silo Overview ↗](https://catopaus.github.io/appliance-os/)):** Beyond public AI and Linux compute repos, I build a single-silo Buildroot `BR2_EXTERNAL` embedded Linux factory (<2s boot across x86_64/ARMv7/ARM64), custom RP2350B/PIO controllers & KiCad PCBs, a pure C99 zero-copy KMS/DRM multi-screen presenter with HDMI-CEC power cascades, and a zero-allocation C99 arcade engine—governed by AI rules, skills, subagents, runtime lifecycle hooks, and a 57-check pre-flash QA gate.
+- **Close to the Silicon ([Embedded Linux & C99 Silo Overview ↗](https://catopaus.github.io/appliance-os/)):** Beyond public AI and Linux compute repos, I build a single-silo Buildroot `BR2_EXTERNAL` embedded Linux factory (<2s boot across x86_64/ARMv7/ARM64), custom RP2350B/PIO controllers & KiCad PCBs, a pure C99 zero-copy KMS/DRM multi-screen presenter with HDMI-CEC power cascades, and a zero-allocation C99 arcade engine—governed by AI rules, skills, subagents, runtime lifecycle hooks, and a 57-check pre-flash QA gate (running 24/7 across 10+ repurposed laptops & servers on a single Gemini AI Ultra subscription with 60–70% quota remaining each cycle).
 
 </details>
 
