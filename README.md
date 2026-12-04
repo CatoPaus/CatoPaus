@@ -41,7 +41,7 @@
 
 > *"I have a cue light I can use to show you when I'm joking, if you like."* — TARS
 >
-> **Cato Paus Skrede** ([`catopaus.github.io`](https://catopaus.github.io/) · [`@CatoPaus`](https://github.com/CatoPaus) · [X `@cato_paus`](https://x.com/cato_paus)) is an **independent programmer and hardware/systems builder** working across **AI developer tooling**, **C/C++ & embedded firmware**, **custom KiCad PCBs & arcade/game systems**, and **bare-metal home servers**—keeping abstractions transparent, binaries close to the silicon, and runtime bloat at zero.
+> **Cato Paus Skrede** ([`catopaus.github.io`](https://catopaus.github.io/) · [`@CatoPaus`](https://github.com/CatoPaus) · [X `@cato_paus`](https://x.com/cato_paus) · [LinkedIn](https://www.linkedin.com/in/cato-paus-skrede-17805a3/)) is an **independent programmer and hardware/systems builder** working across **AI developer tooling**, **C/C++ & embedded firmware**, **custom KiCad PCBs & arcade/game systems**, and **bare-metal home servers**—keeping abstractions transparent, binaries close to the silicon, and runtime bloat at zero.
 
 ---
 
@@ -123,5 +123,5 @@
 </details>
 
 <div align="center">
-  <sub><code>EOF //</code> Built in the lab · <a href="https://catopaus.github.io/">catopaus.github.io ↗</a> · <a href="https://github.com/CatoPaus?tab=repositories">Browse all repositories ↗</a></sub>
+  <sub><code>EOF //</code> Built in the lab · <a href="https://catopaus.github.io/">catopaus.github.io ↗</a> · <a href="https://www.linkedin.com/in/cato-paus-skrede-17805a3/">LinkedIn ↗</a> · <a href="https://github.com/CatoPaus?tab=repositories">Browse all repositories ↗</a></sub>
 </div>
