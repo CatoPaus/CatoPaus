@@ -89,11 +89,10 @@
 
 ---
 
-### `02 //` Community Resources & Sidecar Utilities
+### `02 //` Sidecar Utilities & Experiments
 
 | Repository | Stack | Purpose |
 | :--- | :--- | :--- |
-| [**`Buollinvarjalus-manaidgarddiin`**](https://github.com/CatoPaus/Buollinvarjalus-manaidgarddiin) | `HTML` · `se-NO` | Northern Sámi kindergarten fire-safety resource ([course page ↗](https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/) · [knowledge graph ↗](https://catopaus.github.io/Buollinvarjalus-manaidgarddiin/viz.html)) maintained for the Sámi community. |
 | [**`antigravity.google`**](https://github.com/CatoPaus/antigravity.google) | `Shell` · `Ubuntu / Debian` | Portable updater (`v2.3.10`) for Google Antigravity 2.0 (`Hub`, `IDE`, `CLI`) with `--gpu on\|off\|status` toggle & system updates. |
 | [**`unifi-google-nest-hub`**](https://github.com/CatoPaus/unifi-google-nest-hub) | `Batch` · `WebRTC / IoT` | Streams UniFi Protect security cameras onto Google Nest Hub displays with sub-second latency. |
 | [**`node-banana-genkit`**](https://github.com/CatoPaus/node-banana-genkit) | `TypeScript` | Node-based visual workflow editor built around Genkit pipelines. |
