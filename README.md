@@ -82,14 +82,25 @@
   </a>
 </p>
 
-- [**`open-knowledge-studio`**](https://github.com/CatoPaus/open-knowledge-studio) *(TypeScript · v2.0 · 0 runtime deps · `282` self-tests · `CITATION.cff` · [Architecture ↗](https://catopaus.github.io/open-knowledge-studio/))* — No-guesswork System-1/2 AI research engine & **Google Antigravity App plugin** running natively on the **Google AI Interactions API** (`POST /v1beta/interactions`, zero SDK, ~**$1.50/run** incl. `gemini-nano-banana-3` 16:9 art & TTS): **7 live 0-output-token `gemini-decision-1` gates** across the **Gemini 4 Trio** (`hydrogen`/`neon`/`carbon`), **25+ ISO/RFC/W3C/CLDR/OGC specs** (SSML 1.1 / PLS 1.0 TTS compiler & FIPS 180-4 live drift auditor), zero-dep PDF Source Verification Reader, one-prompt unattended **AUTO** + `--compact-media` (`<15 MB`), on-the-fly **MCP servers**, native **A2UI MCP Extension v1.0 (`a2ui://`)**, and clone-and-extend offline `A2UI v1.0` + `OKF v0.3` studios where follow-up runs appear in the **top-bar dropdown** and reuse verified knowledge on disk for faster, lower-token builds.
+- [**`open-knowledge-studio`**](https://github.com/CatoPaus/open-knowledge-studio) *(TypeScript · v2.0 · 0 runtime deps · `309` self-tests · `CITATION.cff` · [Architecture & 4 Live Demos ↗](https://catopaus.github.io/open-knowledge-studio/))* — No-guesswork System-1/2 AI research engine & **Google Antigravity App plugin** running natively on the **Google AI Interactions API** (`POST /v1beta/interactions`, zero SDK, ~**$1.50/run** incl. `gemini-nano-banana-3` WebP art & MP3 TTS): **7 live 0-output-token `gemini-decision-1` gates** across the **Gemini 4 Trio** (`hydrogen`/`neon`/`carbon`), **26+ ISO/RFC/W3C/CLDR/OGC specs** (zero-dep ISO 32000-1 PDF verification reader, SSML 1.1 / PLS 1.0 TTS compiler & FIPS 180-4 live drift auditor), interactive `FlowDiagram` ASTs, one-prompt unattended **AUTO** + `--compact-media` (`<15 MB`), on-the-fly **MCP servers**, native **A2UI MCP Extension v1.0 (`a2ui://`)**, and clone-and-extend offline `A2UI v1.0` + `OKF v0.3` studios where follow-up runs appear in the **top-bar dropdown** and reuse verified knowledge on disk.
 - [**`genkit-turboquant-embedder`**](https://github.com/CatoPaus/genkit-turboquant-embedder) *(TypeScript · C++ N-API · [Research Spec ↗](https://catopaus.github.io/turboquant/))* — Sends a **96-byte packed `Uint8Array` chunk** instead of ~15 KB of 64-bit float JSON (`number[]`), cutting **wire bandwidth by 99.37%**, **vector RAM by 96.88%** vs. Float32, and serialization power with ~114 ns native 64-bit POPCNT Hamming retrieval.
 - [**`Antigravity-Agent-Mesh`**](https://github.com/CatoPaus/Antigravity-Agent-Mesh) *(Shell · Linux)* — Wires two used Dell Precision T7610 dual-Xeon workstations into a **4-socket, 64-thread, 192 GB ECC** home compute mesh with Antigravity **Connect over SSH** (`v2.33.0+`) compatibility, per-host S5 Wake-on-LAN, and *Interstellar*-inspired **TARS & CASE** voices.
 - [**`strudel-projects`**](https://github.com/CatoPaus/strudel-projects) *(JavaScript · `strudel.cc` · [Inside Strudel Studio ↗](https://catopaus.github.io/strudel-studio/))* — Public playable song catalog & deduplicated 48 kHz lossless WAV sample pool published from my private **Strudel Studio** workbench (**Gemini 4 Neon**, dual-encoder `EmbeddingGemma 2` + Google Magenta `MusicCoCa` Multimodal RAG over `3,014` samples, offline **Magenta RealTime 2** instrument baking, grounded Magenta GMD/DX7/Coconet/Lakh MIDI corpora, and closed-loop **Mix + Stems Critique by Ear**).
 
 ---
 
-### `02 //` Sidecar Utilities & Experiments
+### `02 //` Live OKS v2.0 Showcases (Compiled End-to-End · Clone & Extend)
+
+| Showcase Studio | Locale | Grounded Assets | Live Links |
+| :--- | :---: | :--- | :--- |
+| [**`eu-ai-act-oss-guide`**](https://github.com/CatoPaus/eu-ai-act-oss-guide) | `en-US` | `19` sources / `27` OKF nodes · 3 EUR-Lex MCPs · `5` WebP · `13.7m` MP3 (`8.06 MiB`) | [**Live Studio ↗**](https://catopaus.github.io/eu-ai-act-oss-guide/) · [OKF Graph ↗](https://catopaus.github.io/eu-ai-act-oss-guide/viz.html) |
+| [**`yosemite-valley-safety`**](https://github.com/CatoPaus/yosemite-valley-safety) | `en-US` | `54` sources / `62` OKF nodes · `5` WebP · `10.5m` MP3 (`7.02 MiB`) | [**Live Studio ↗**](https://catopaus.github.io/yosemite-valley-safety/) · [OKF Graph ↗](https://catopaus.github.io/yosemite-valley-safety/viz.html) |
+| [**`bryggen-bergen-kulturminne`**](https://github.com/CatoPaus/bryggen-bergen-kulturminne) | `nb-NO` | `52` sources / `61` OKF nodes · `bryggen-open-data-mcp` · `6` WebP · `18.0m` MP3 (`10.71 MiB`) | [**Live Studio ↗**](https://catopaus.github.io/bryggen-bergen-kulturminne/) · [OKF Graph ↗](https://catopaus.github.io/bryggen-bergen-kulturminne/viz.html) |
+| [**`northern-lights-co2-terminal-oygarden`**](https://github.com/CatoPaus/northern-lights-co2-terminal-oygarden) | `nb-NO` | `41` sources / `49` OKF nodes · 2 CCS MCPs · `5` WebP · `15.3m` MP3 (`8.73 MiB`) | [**Live Studio ↗**](https://catopaus.github.io/northern-lights-co2-terminal-oygarden/) · [OKF Graph ↗](https://catopaus.github.io/northern-lights-co2-terminal-oygarden/viz.html) |
+
+---
+
+### `03 //` Sidecar Utilities & Experiments
 
 | Repository | Stack | Purpose |
 | :--- | :--- | :--- |
@@ -99,7 +110,7 @@
 
 ---
 
-### `03 //` Lab Architecture & Stack
+### `04 //` Lab Architecture & Stack
 
 <div align="center">
   <picture>
