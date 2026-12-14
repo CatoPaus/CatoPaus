@@ -95,7 +95,6 @@
 | :--- | :--- | :--- |
 | [**`antigravity.google`**](https://github.com/CatoPaus/antigravity.google) | `Shell` · `Ubuntu / Debian` | Portable updater (`v2.3.10`) for Google Antigravity 2.0 (`Hub`, `IDE`, `CLI`) with `--gpu on\|off\|status` toggle & system updates. |
 | [**`unifi-google-nest-hub`**](https://github.com/CatoPaus/unifi-google-nest-hub) | `Batch` · `WebRTC / IoT` | Streams UniFi Protect security cameras onto Google Nest Hub displays with sub-second latency. |
-| [**`node-banana-genkit`**](https://github.com/CatoPaus/node-banana-genkit) | `TypeScript` | Node-based visual workflow editor built around Genkit pipelines. |
 | [**`genkit`**](https://github.com/CatoPaus/genkit) | `TypeScript` | Fork & experimentation sandbox for Google's open-source Genkit AI framework. |
 
 ---
