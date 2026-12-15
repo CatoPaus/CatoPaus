@@ -33,9 +33,9 @@
   <text x="24" y="60" class="sans" font-size="19" font-weight="700" fill="#0F172A">open-knowledge-studio</text>
 
   <!-- Description -->
-  <text x="24" y="86" class="sans" font-size="12.5" fill="#475569">7 live 0-output-token System-1 gates on Gemini 4,</text>
-  <text x="24" y="104" class="sans" font-size="12.5" fill="#475569">26+ ISO/W3C specs, Open Data &amp; on-the-fly MCPs</text>
-  <text x="24" y="122" class="sans" font-size="12.5" fill="#475569">-&gt; A2UI MCP v1.0 (a2ui://) &amp; offline OKF studios.</text>
+  <text x="24" y="86" class="sans" font-size="12.5" fill="#475569">Character-span PDF grounding, Open-Media firewall</text>
+  <text x="24" y="104" class="sans" font-size="12.5" fill="#475569">&amp; Gemini 4 System-1 gates (318 tests, 26+ specs)</text>
+  <text x="24" y="122" class="sans" font-size="12.5" fill="#475569">-&gt; A2UI MCP v1.0 &amp; offline OKF studios (~$1.50).</text>
 
   <!-- Footer Pills -->
   <g transform="translate(24, 152)">
