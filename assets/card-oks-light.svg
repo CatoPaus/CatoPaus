@@ -35,7 +35,7 @@
   <!-- Description -->
   <text x="24" y="86" class="sans" font-size="12.5" fill="#475569">Gemini Decision 2 (~$0.01/course), 48 KB PDFs,</text>
   <text x="24" y="104" class="sans" font-size="12.5" fill="#475569">OKF v0.3 §4.1 x-okstudio-* &amp; Open-Media firewall</text>
-  <text x="24" y="122" class="sans" font-size="12.5" fill="#475569">-&gt; A2UI MCP v1.0 &amp; 4/4 zero-defect live studios.</text>
+  <text x="24" y="122" class="sans" font-size="12.5" fill="#475569">-&gt; A2UI MCP v1.0 &amp; 4 inspectable live studios.</text>
 
   <!-- Footer Pills -->
   <g transform="translate(24, 152)">
